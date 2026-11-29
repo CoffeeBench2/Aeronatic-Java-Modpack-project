@@ -1,0 +1,13 @@
+name = "Create_Warnautics-1.1+mc.1.21.1"
+filename = "Create_Warnautics-1.1+mc.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DtRY2QQN/versions/jpF6JTEp/Create_Warnautics-1.1%2Bmc.1.21.1.jar"
+hash-format = "sha512"
+hash = "7a25804a369fd68119e99fd270e49886e0cc4325f36186c1a43197222830bf86c5d76c4c2369fe8d7c189eddb00eafb840e01976f8f08d2c844f704f2459ae6f"
+
+[update]
+[update.modrinth]
+mod-id = "DtRY2QQN"
+version = "jpF6JTEp"
