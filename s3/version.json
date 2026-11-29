@@ -1,9 +1,9 @@
 {
-  "version": "3.4.0",
+  "version": "3.5.0",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Christmas update! New in the /shop: the Emperor rank, land claim packs for Beans, airship contrails and new trails, auras and gradient names. New mods: Macaw's Holidays and Create: Bells & Whistles. MapSyncer removed. Crash reports can now be sent to staff with one click.",
+  "notes": "Flight Control 0.8.5 (new thruster/flap control modes, better fixed-wing takeoff and landing, save-freeze fix), Create: Radars 5.1.3 (Sky Radar, Sonar, Directional Jammer, swivel support; re-link your weapon networks after updating) and new: Create: Warnautics (bombs, bombsight, rocket pods for ships).",
   "retired": [
     "mapsyncer-"
   ]
