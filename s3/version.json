@@ -1,9 +1,9 @@
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Flight Control 0.8.5 (new thruster/flap control modes, better fixed-wing takeoff and landing, save-freeze fix), Create: Radars 5.1.3 (Sky Radar, Sonar, Directional Jammer, swivel support; re-link your weapon networks after updating) and new: Create: Warnautics (bombs, bombsight, rocket pods for ships).",
+  "notes": "Code Red is coming: the Mystical Crate drops Saturday 20:00 (SLST) in the new Event Arena, guarded by the Sentinel bosses. New: Sable Life (boss engine, arena only, not craftable) and the arena boss music (AeroCore 1.5.6).",
   "retired": [
     "mapsyncer-"
   ]
