@@ -2,6 +2,16 @@
   "_comment": "Season 3 news. Source of truth: scripts/s3-overrides/config/ (build_s3_channel.py copies it to s3/overrides/config/). Core 1.4.9+ also fetches the s3/ copy live from the public repo, so news can change without an update.",
   "entries": [
     {
+      "version": "3.6.2",
+      "date": "December 2026",
+      "tag": "HOTFIX",
+      "title": "Tanks Stay in Tank Wars",
+      "fixed": [
+        "Tank Wars controls, HUD and the \"press R\" message no longer show up in single-player or LAN worlds",
+        "Control chairs keep your own key bindings everywhere. If an older Tank Wars version changed them, they are put back to the defaults once"
+      ]
+    },
+    {
       "version": "3.6.1",
       "date": "December 2026",
       "tag": "UPDATE",

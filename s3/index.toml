@@ -27,12 +27,12 @@ metafile = true
 
 [[files]]
 file = "mods/aerolifebridge-0-2-0.pw.toml"
-hash = "accb85c07165401f1269cf6c70801b33bdad18fb47b1dc0aee183f5721df096c"
+hash = "0bfce1eff6cfe4908872b22cda7c25699351a36e9653a9926cef69e7227f735c"
 metafile = true
 
 [[files]]
 file = "mods/aerowarptics-1-3-0.pw.toml"
-hash = "2521fea833337bc4f6813c594ff7c1e52012f9f4672c864fce0d85c48cd2e76e"
+hash = "79018b7e1a44e615a7d4f67d26f9083c9a46140b4e8e81e4ba8c22b774e4d800"
 metafile = true
 
 [[files]]
@@ -162,17 +162,17 @@ metafile = true
 
 [[files]]
 file = "mods/coffeesaerocore-1-5-6.pw.toml"
-hash = "00bda92fead8b8debd7db305ca198b8723980cacff1d17ac9556e644829b255a"
+hash = "798ea161499c4945e3ae1f9a32914d5339e1261d53d59e73503a51847d71219e"
 metafile = true
 
 [[files]]
 file = "mods/coffeesaeroskins-1-1-1.pw.toml"
-hash = "6803b8d4baf942866d08e852dc6c26d0a0f17fa8f12f1a6465b1953c200cf68d"
+hash = "8e95434bc7c205d7e86cea8970503a4d3d1d1aac50018256b190a6413e59104b"
 metafile = true
 
 [[files]]
-file = "mods/coffeestankwars-0-8-0.pw.toml"
-hash = "c1e58e6de836d1534c21fde52515843e79dd2021f5137f967b7f5080eaa37f94"
+file = "mods/coffeestankwars-0-8-1.pw.toml"
+hash = "56fa39f17a9dbce6a353a805e701a88df2d6f0c0ad19e1480a49919393a98fd8"
 metafile = true
 
 [[files]]
@@ -577,32 +577,32 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-chunks-neoforge-2101-1-22.pw.toml"
-hash = "d73da27a216c14b4c77d9d75aba4e29706cb781731c6ee313ea605929c432f4a"
+hash = "ab904a9dbfceb9addad0163e17cd9dd51b95995b8935699acf4f8c9974e26882"
 metafile = true
 
 [[files]]
 file = "mods/ftb-essentials-neoforge-2101-1-10.pw.toml"
-hash = "a0761ba4964d3462f8a4d5de2edfea2e99e2226e27a3b62b09691010c2eebce8"
+hash = "fff58f19608398959b3fa42ef2bbe3f12da2f73cc3afd1449944ef865086cf27"
 metafile = true
 
 [[files]]
 file = "mods/ftb-library-neoforge-2101-1-36.pw.toml"
-hash = "fc744b35c5b7a975518aed7b03e5def7a5caacaae95c27b79245093d5455ed64"
+hash = "38269cb5b347b98a256560ac1fbb457032198afd90a70193e22b82df5471061a"
 metafile = true
 
 [[files]]
 file = "mods/ftb-quests-neoforge-2101-1-36.pw.toml"
-hash = "8c6444ff4920f2c6d8c2049935c7ae81c8a9b6edab0ef84de5c1b32c4f341e44"
+hash = "34df9f4e1bf1745ab72b4d7cc140b525452abf1cc8064efffa4eadadfb4db8ae"
 metafile = true
 
 [[files]]
 file = "mods/ftb-teams-neoforge-2101-1-11.pw.toml"
-hash = "31f3d941b2b9aeda16eaede49b899aeab2aa6a9c63bdf73b3f5991202c167394"
+hash = "651f7fbd6c38a64f0757b3c46d5d1a0ce173a47fa574fe1ee8b6386cc988c2db"
 metafile = true
 
 [[files]]
 file = "mods/ftb-ultimine-neoforge-2101-1-15.pw.toml"
-hash = "af03dee2b97affcca5b075b29441ebbd6e011fec8d033779d3f54a5da18ee2a6"
+hash = "b024ed7db5562d7898903789c1503375fb0f7352a61e89d1aae8bd95bf2cf163"
 metafile = true
 
 [[files]]
@@ -707,7 +707,7 @@ metafile = true
 
 [[files]]
 file = "mods/let-it-walk-0-1-5.pw.toml"
-hash = "915d7458d6a2e81762b3983b3b0d7c09e0c4b1b94ea0461aefc0d96320493513"
+hash = "04c64fc0099d01a817aeaf82ce1ce16a7520808745cb640ef1a621d7058fbb23"
 metafile = true
 
 [[files]]
@@ -882,7 +882,7 @@ metafile = true
 
 [[files]]
 file = "mods/sablelife-neoforge-1-21-1-v0-1-450.pw.toml"
-hash = "51fccc9dc46ee860466153c79392af314b03ab9ed052f7cb8a8f01088cc46c7a"
+hash = "49ff5900429a917a43fafcdd32aee8b64c1de83b0fc5f8a6809227a692a2aeea"
 metafile = true
 
 [[files]]
@@ -1042,7 +1042,7 @@ metafile = true
 
 [[files]]
 file = "mods/weatherglass-0-6-0-1-21-1-neoforge.pw.toml"
-hash = "d4747030ad9d867b89d0682398f6d057eacaf2b0df378d26eafa0e7b3d046fd1"
+hash = "1870e4536a5983eb822df443ebb677017402b0d85670cdb50c2d63b2e5fa0789"
 metafile = true
 
 [[files]]
@@ -1127,11 +1127,11 @@ metafile = true
 
 [[files]]
 file = "overrides/config/coffees_aero_announcements.json"
-hash = "d3cfa44b6edae010dcf798a40536dc7f65addc50a79a35ea68449b28a2791e03"
+hash = "a5f68b8d13732cc060bd22730a8de0da47d0616ceee401e51871ca78b03e6940"
 
 [[files]]
 file = "overrides/config/coffeesaerosmp_core-client.toml"
-hash = "f0b161bd538b1e6d7d8ffdb46c4eabd9e4e6b689d8d5a9fd54d94d1951bdc376"
+hash = "e623fa0fc0eb875f6b5b85bf3fc060f5c2b73c3241f55bd8dba554fe3f43f51b"
 
 [[files]]
 file = "overrides/config/simple-rpc/simple-rpc.toml"

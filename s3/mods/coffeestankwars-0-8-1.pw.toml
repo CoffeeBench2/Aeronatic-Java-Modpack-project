@@ -1,0 +1,8 @@
+name = "CoffeesTankWars-0.8.1"
+filename = "CoffeesTankWars-0.8.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.6.2/CoffeesTankWars-0.8.1.jar"
+hash-format = "sha256"
+hash = "0af757a692f2e32943bdac09c6b7db344f6034f884566dc8fe0aa0b2d7079980"
