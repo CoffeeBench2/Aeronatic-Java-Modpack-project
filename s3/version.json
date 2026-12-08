@@ -1,9 +1,9 @@
 {
-  "version": "3.6.1",
+  "version": "3.6.2",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "New lands are coming: Terralith biomes, Towns and Towers villages, When Dungeons Arise dungeons and deeper oceans in newly generated land. Lock your trains with Who Touched My Train, bigger bogies from Blocks & Bogies, and 33 mod updates tested on a copy of the server. Replay Mod removed from every install (Flashback replaces it).",
+  "notes": "Tank Wars controls and HUD no longer show up in single-player or LAN worlds, and control chairs keep your own key bindings.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
