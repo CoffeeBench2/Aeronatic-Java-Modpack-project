@@ -2,6 +2,28 @@
   "_comment": "Season 3 news. Source of truth: scripts/s3-overrides/config/ (build_s3_channel.py copies it to s3/overrides/config/). Core 1.4.9+ also fetches the s3/ copy live from the public repo, so news can change without an update.",
   "entries": [
     {
+      "version": "3.6.1",
+      "date": "December 2026",
+      "tag": "UPDATE",
+      "title": "New Lands, Deeper Seas",
+      "body": "The world is about to get a lot bigger. Land past the old border is being generated now, and it won't look like anything you've seen here yet.",
+      "added": [
+        "New biomes from Terralith in newly generated land",
+        "Towns and Towers: villages for every biome, plus outposts to raid",
+        "When Dungeons Arise: huge dungeons, castles and ruins to explore out in the new land",
+        "Oceans in new land are around three times deeper. Plenty of room for submarines",
+        "Create: Who Touched My Train: lock your trains so only you and the people you allow can drive them",
+        "Create: Blocks & Bogies: bigger train bogies, with and without valve gear"
+      ],
+      "fixed": [
+        "33 mods updated, all tested together on a copy of the server first",
+        "Autocannons mounted on ships keep firing and you can get off them again"
+      ],
+      "removed": [
+        "Replay Mod and its Sable add-on. Flashback does the same job with half the memory, so the update removes Replay Mod from every install"
+      ]
+    },
+    {
       "version": "3.1.0",
       "date": "November 2026",
       "tag": "MAJOR",

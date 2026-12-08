@@ -1,0 +1,13 @@
+name = "stonezone-1.21-2.11.23-neoforge"
+filename = "stonezone-1.21-2.11.23-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uYwn8IP5/versions/Z78XWAnP/stonezone-1.21-2.11.23-neoforge.jar"
+hash-format = "sha512"
+hash = "6e28673e9251cc8c086ba88ccd3281d8aabf59ac7dd66871b09d9a46c51e05233ba377cf16efbdd5e05a48ed2e5e4c57bfc96926097c1dd04fc17ab0b523bdac"
+
+[update]
+[update.modrinth]
+mod-id = "uYwn8IP5"
+version = "Z78XWAnP"

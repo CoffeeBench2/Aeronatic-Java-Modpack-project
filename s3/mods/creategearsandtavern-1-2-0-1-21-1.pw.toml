@@ -1,0 +1,13 @@
+name = "creategearsandtavern-1.2.0-1.21.1"
+filename = "creategearsandtavern-1.2.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZjAeukl9/versions/2fjPxg1H/creategearsandtavern-1.2.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "00f62226a3e78ce82f5ed3900ff38c05eb1f43788799d56146c29c5a309b5c19ed7fbb09c5a5338498fbfa62a388f3cdc5d55800da92ac46279590f116b240df"
+
+[update]
+[update.modrinth]
+mod-id = "ZjAeukl9"
+version = "2fjPxg1H"

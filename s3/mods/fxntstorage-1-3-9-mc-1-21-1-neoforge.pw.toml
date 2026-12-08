@@ -1,0 +1,13 @@
+name = "fxntstorage-1.3.9+mc-1.21.1-neoforge"
+filename = "fxntstorage-1.3.9+mc-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h6BAXuvn/versions/6LuJGX9g/fxntstorage-1.3.9%2Bmc-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "98230e2425cab13b00db96c05687969939de79e9203a0e33e7b8fe9b0577dd9e90e97dbc9e6b4d2269e46c33bda517e00feac9f60d1eda71f69a7b85a1cd89fc"
+
+[update]
+[update.modrinth]
+mod-id = "h6BAXuvn"
+version = "6LuJGX9g"

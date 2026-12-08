@@ -1,0 +1,13 @@
+name = "create_ratatouille-1.21.1-1.4.1"
+filename = "create_ratatouille-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XM0ifg8q/versions/dz4k9N24/create_ratatouille-1.21.1-1.4.1.jar"
+hash-format = "sha512"
+hash = "b4634ae78a716b75a07ba8922e8d67ed2bdfad7a73394a2b325874738fa72c259d55e9a07f76522389d72827ddaf69f70630331cea999e694e5d8abce0c50f58"
+
+[update]
+[update.modrinth]
+mod-id = "XM0ifg8q"
+version = "dz4k9N24"

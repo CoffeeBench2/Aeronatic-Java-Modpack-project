@@ -1,0 +1,13 @@
+name = "create_connected-1.3.4-mc1.21.1"
+filename = "create_connected-1.3.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "05dd0871ae5813b4cc395be5a667e93ffd85e50a86543744331257dd65ea9ba3b801486c557d1687bf114fe446e5265ab10fce606c499f25b313d8af561641f4"
+
+[update]
+[update.modrinth]
+mod-id = "Vg5TIO6d"
+version = "nu0SRAzo"
