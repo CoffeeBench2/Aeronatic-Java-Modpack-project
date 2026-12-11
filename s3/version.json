@@ -1,9 +1,9 @@
 {
-  "version": "3.6.3",
+  "version": "3.6.4",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Distant Horizons updated to 3.4.1. New optional download in the launcher: ready-made distant terrain for 10k around spawn and the crash site, merged into your own terrain (nothing you have built up is lost).",
+  "notes": "The distant terrain download now resumes where it stopped (no more starting over after a dropped connection), retries by itself, and has its own screen: progress, pause, retry and troubleshooting. Find it under \"Distant terrain\" on the title screen.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
