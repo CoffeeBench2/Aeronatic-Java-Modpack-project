@@ -1127,7 +1127,7 @@ metafile = true
 
 [[files]]
 file = "overrides/config/coffees_aero_announcements.json"
-hash = "a5f68b8d13732cc060bd22730a8de0da47d0616ceee401e51871ca78b03e6940"
+hash = "dc36185345b3dad0a77f8b920cc2c658dd1e171118c717add17aadae68bfdd39"
 
 [[files]]
 file = "overrides/config/coffeesaerosmp_core-client.toml"

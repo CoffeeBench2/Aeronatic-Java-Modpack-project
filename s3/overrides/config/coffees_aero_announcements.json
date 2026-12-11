@@ -2,6 +2,29 @@
   "_comment": "Season 3 news. Source of truth: scripts/s3-overrides/config/ (build_s3_channel.py copies it to s3/overrides/config/). Core 1.4.9+ also fetches the s3/ copy live from the public repo, so news can change without an update.",
   "entries": [
     {
+      "version": "3.6.5",
+      "date": "December 2026",
+      "tag": "EVENT",
+      "title": "The Sentinels Return",
+      "body": "The Sentinels land in the arena this Saturday at 20:00 Sri Lanka time (14:30 UTC) and stay for 4 hours. Take them down, unlock the Mystical Crate and hold the hill to win it. Everyone who joins the fight gets a reward too. Type /warp arena to get there.",
+      "banner": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-news-2026-12-11/news-3.6.5-sentinels-banner.png",
+      "images": [
+        "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-news-2026-12-11/news-3.6.5-spider-mech.png",
+        "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-news-2026-12-11/news-3.6.5-crash-site.png",
+        "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-news-2026-12-11/news-3.6.5-distant-terrain.png"
+      ],
+      "added": [
+        "Distant terrain: a ready-made distant view for 10,000 blocks around spawn and the crash site. Get it from the title screen, it merges into your own terrain",
+        "Distant Horizons 3.4.1",
+        "A Sentinel crash site out in the badlands, with salvage chests that give everyone their own loot",
+        "The world border is now 60,000 blocks wide",
+        "/rtp drops you anywhere inside the border, never within 1,000 blocks of someone's claim",
+        "A new spawn point, so nobody lands inside a tree anymore",
+        "A quote from a classic book every half hour, from Marcus Aurelius, Seneca, Sun Tzu and more",
+        "Fraction wars: book a fight with another party, both sides sign, then battle it out over your bases"
+      ]
+    },
+    {
       "version": "3.6.2",
       "date": "December 2026",
       "tag": "HOTFIX",
