@@ -1,9 +1,9 @@
 {
-  "version": "3.6.4",
+  "version": "3.6.5",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "The distant terrain download now resumes where it stopped (no more starting over after a dropped connection), retries by itself, and has its own screen: progress, pause, retry and troubleshooting. Find it under \"Distant terrain\" on the title screen.",
+  "notes": "The distant terrain pack no longer keeps a spare 6.5 GB copy after merging, so it uses half the disk space. After a season reset it downloads again by itself.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
