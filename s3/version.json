@@ -1,12 +1,40 @@
 {
-  "version": "3.6.2",
+  "version": "3.6.3",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Tank Wars controls and HUD no longer show up in single-player or LAN worlds, and control chairs keep your own key bindings.",
+  "notes": "Distant Horizons updated to 3.4.1. New optional download in the launcher: ready-made distant terrain for 10k around spawn and the crash site, merged into your own terrain (nothing you have built up is lost).",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
     "sablereforgedplay-"
-  ]
+  ],
+  "dhLodPack": {
+    "id": "s3-2026-12-11-dh341",
+    "worldFolder": "st0tmgmnjao6q@minecraft@@overworld",
+    "size": 6494179328,
+    "sha256": "b3c124da68301d446ad4917fccd80665e22ac460068a4711215c1d18e8c024b3",
+    "parts": [
+      {
+        "url": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-distant-terrain-2026-12-11/s3-2026-12-11-dh341.sqlite.part1",
+        "size": 1900000000,
+        "sha256": "aedd00397840f2703eac8aef0e95816437b5a0ec0adee6d2aa87c1623a24641f"
+      },
+      {
+        "url": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-distant-terrain-2026-12-11/s3-2026-12-11-dh341.sqlite.part2",
+        "size": 1900000000,
+        "sha256": "f5a5b97d8a871c3bd871459911ff45455577013c635bf67bc87eb86485b3fa7b"
+      },
+      {
+        "url": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-distant-terrain-2026-12-11/s3-2026-12-11-dh341.sqlite.part3",
+        "size": 1900000000,
+        "sha256": "4d1f2c14634ad200c3f4e8597bbd6178caa3f7c351defb490d4a1b2e090a40de"
+      },
+      {
+        "url": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-distant-terrain-2026-12-11/s3-2026-12-11-dh341.sqlite.part4",
+        "size": 794179328,
+        "sha256": "83716c2b24146d9be16629e9c09fc6b049c348be05046bdd84730058065b933e"
+      }
+    ]
+  }
 }
