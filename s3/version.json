@@ -1,9 +1,9 @@
 {
-  "version": "3.6.5",
+  "version": "3.6.6",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "The distant terrain pack no longer keeps a spare 6.5 GB copy after merging, so it uses half the disk space. After a season reset it downloads again by itself.",
+  "notes": "Fewer client crashes: Easy Building no longer crashes the game when you disconnect, die or change worlds; right-clicking a rope next to a ship no longer crashes the game; Spatial GUI is updated (1.5 -> 1.13.2), which fixes a startup crash.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
