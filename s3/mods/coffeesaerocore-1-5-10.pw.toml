@@ -3,6 +3,6 @@ filename = "CoffeesAeroCore-1.5.10.jar"
 side = "client"
 
 [download]
-url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.6.6/CoffeesAeroCore-1.5.10.jar"
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.6.7/CoffeesAeroCore-1.5.10.jar"
 hash-format = "sha256"
 hash = "4afe1c6f6b1f1e4eca08297818b87803cc55f240f3eadc289eeec9df13daf289"
