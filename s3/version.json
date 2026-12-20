@@ -1,9 +1,9 @@
 {
-  "version": "3.6.6",
+  "version": "3.6.7",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Fewer client crashes: Easy Building no longer crashes the game when you disconnect, die or change worlds; right-clicking a rope next to a ship no longer crashes the game; Spatial GUI is updated (1.5 -> 1.13.2), which fixes a startup crash.",
+  "notes": "New: Tipsy Skies, our own drinking mod. Tavern liquor and cocktails now make you tipsy, then drunk, then plastered. Drink too much and you black out. If that happens up in the air, you float down slowly and land safe. After a big night you wake up with a hangover: you mine and hit a bit weaker for a few minutes. Milk or a bottle of water cuts the hangover in half, once per night. Dying won't get rid of it. You can't drink while gliding, while seated if that drink would knock you out, or once you've blacked out. Tavern drinks now give these effects instead of Tavern's own tipsy and nausea. Camera sway can be turned down or off in the mod's client settings. Create Xaero's Map 1.4.2 fixes the map lag on flying machines that carry big cannons. Flashback is now in the pack for recording replays, with our Aero Replay fixes so ships and effects show up in them. Heads up: Flashback can record Simple Voice Chat, so other players' voices may end up in your replays.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
