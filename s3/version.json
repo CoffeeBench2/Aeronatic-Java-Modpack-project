@@ -1,9 +1,9 @@
 {
-  "version": "3.6.8",
+  "version": "3.6.9",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Let it Walk 1.0.0: the big walker update. Walkers handle and steer better, and it brings a new required mod, Dash Panels, which the pack installs for you. Sentinel Walkers in Code Red now spawn with all four legs, slow down when they lose one, and the event keeps going even if one of them can't land.",
+  "notes": "Sable Life 0.1.518: the boss mod behind the Event Arena gets new tricks, like the Honeycomb Shield, Wingtip Trail, Sensor Mines and long-range attacks. Sentinel Walkers keep their legs in a fight now. Synaxis joints (Revolute Motor, Joint Motor, Linear Actuator, Constraint Anchor) can be crafted in survival. CBC Military Supplement and CBC Advanced Technology both work in survival now, so you can craft their extra shells, torpedoes, racked bombs, rocket pods and twin autocannons.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
