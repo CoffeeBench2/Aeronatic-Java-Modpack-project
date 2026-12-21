@@ -1,0 +1,8 @@
+name = "AeroLifeBridge-0.3.12"
+filename = "AeroLifeBridge-0.3.12.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.6.9/AeroLifeBridge-0.3.12.jar"
+hash-format = "sha256"
+hash = "cbf26a4c286acd7c24a409966a6c19cdbb012b8ab3d89f06d30c3c3144519838"
