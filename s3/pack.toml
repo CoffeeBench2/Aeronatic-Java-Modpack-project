@@ -1,11 +1,11 @@
 name = "Coffees Aero SMP Season 3"
-version = "3.7.1"
+version = "3.7.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f18f71b604eaceba838c028f4f38c649388183a3a8dbe2fcf72cddfd0d5a5295"
+hash = "35e8a832ca389be0deafaf1d603622280dc484b5cd27fefd0c0af2ab6b699c9e"
 
 [versions]
 minecraft = "1.21.1"
