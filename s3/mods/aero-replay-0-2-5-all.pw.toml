@@ -3,6 +3,6 @@ filename = "aero_replay-0.2.5-all.jar"
 side = "both"
 
 [download]
-url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.0/aero_replay-0.2.5-all.jar"
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.1/aero_replay-0.2.5-all.jar"
 hash-format = "sha256"
 hash = "9088b44284e5d44e1b789d0853a433ccc1a5ef632bbf592529fbee4cd9e69ca7"
