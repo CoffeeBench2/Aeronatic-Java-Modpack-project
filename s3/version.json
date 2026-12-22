@@ -1,9 +1,9 @@
 {
-  "version": "3.7.0",
+  "version": "3.7.1",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Rank titles are here. Open /shop and go to Titles to pick the title in front of your name. Your rank's title and every one below it come with your subscription, and you can buy any title forever with Coffee Beans, with a colour that slides across it. Sentinels also find their feet before they start walking now.",
+  "notes": "Animated names move properly now. The DOOM name, the rank titles and rainbow names slide smoothly in chat, on the tab list and above your head. Before this, chat kept one frozen frame. The Doom trail also shows on you in the Wardrobe.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
