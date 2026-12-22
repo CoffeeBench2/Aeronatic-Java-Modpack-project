@@ -1,9 +1,9 @@
 {
-  "version": "3.6.9",
+  "version": "3.7.0",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Sable Life 0.1.518: the boss mod behind the Event Arena gets new tricks, like the Honeycomb Shield, Wingtip Trail, Sensor Mines and long-range attacks. Sentinel Walkers keep their legs in a fight now. Synaxis joints (Revolute Motor, Joint Motor, Linear Actuator, Constraint Anchor) can be crafted in survival. CBC Military Supplement and CBC Advanced Technology both work in survival now, so you can craft their extra shells, torpedoes, racked bombs, rocket pods and twin autocannons.",
+  "notes": "Rank titles are here. Open /shop and go to Titles to pick the title in front of your name. Your rank's title and every one below it come with your subscription, and you can buy any title forever with Coffee Beans, with a colour that slides across it. Sentinels also find their feet before they start walking now.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
