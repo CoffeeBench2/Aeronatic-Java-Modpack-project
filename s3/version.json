@@ -1,9 +1,9 @@
 {
-  "version": "3.7.1",
+  "version": "3.7.2",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Animated names move properly now. The DOOM name, the rank titles and rainbow names slide smoothly in chat, on the tab list and above your head. Before this, chat kept one frozen frame. The Doom trail also shows on you in the Wardrobe.",
+  "notes": "AeroCore now tells the server which mods and resource packs you play with, so staff can spot x-ray and freecam. It sends mod names, the names of your switched-on packs, and whether stone and similar blocks are see-through. It never sends files or anything else from your PC, and your own game log shows what was sent. Nobody is banned automatically: staff look first.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
