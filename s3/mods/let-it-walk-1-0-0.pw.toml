@@ -3,6 +3,6 @@ filename = "let_it_walk-1.0.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.6.9/let_it_walk-1.0.0.jar"
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.0/let_it_walk-1.0.0.jar"
 hash-format = "sha256"
 hash = "37c83fa3f8b31148f5822a6719e25e92d27e755ad92aac8866d65b26e3009c61"

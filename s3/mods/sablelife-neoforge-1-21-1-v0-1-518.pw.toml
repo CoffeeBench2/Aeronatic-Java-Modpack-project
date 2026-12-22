@@ -3,6 +3,6 @@ filename = "sablelife-neoforge-1.21.1-v0.1.518.jar"
 side = "both"
 
 [download]
-url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.6.9/sablelife-neoforge-1.21.1-v0.1.518.jar"
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.0/sablelife-neoforge-1.21.1-v0.1.518.jar"
 hash-format = "sha256"
 hash = "082d1e7e9d4c69802811b592b185346e80524db04696cf3ee16a252028513765"
