@@ -1,9 +1,9 @@
 {
-  "version": "3.7.4",
+  "version": "3.7.5",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "AeroWarptics 1.4: ship berths, rift gates for trains, flying in formation, rift storms and a lot of new machines. Distant Horizons 3.5 needs less graphics memory. Create Stuff and Additions is updated too. You need this version to join the server.",
+  "notes": "Fixes the blank blue screen some of you got after the last update. AeroWarptics 1.4: ship berths, rift gates for trains, flying in formation, rift storms and a lot of new machines. Create Stuff and Additions is updated too. You need this version to join the server.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
