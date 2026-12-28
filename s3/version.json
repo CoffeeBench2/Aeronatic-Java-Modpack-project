@@ -1,13 +1,14 @@
 {
-  "version": "3.7.3",
+  "version": "3.7.4",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Two crash fixes: big TFMG fireboxes that are only partly loaded, and cannons from CBC Advanced Technology in singleplayer worlds. The menu now shows our spawn, slowly turning, and the season day. On a weak PC, switch on Simple Menu in the toggles.",
+  "notes": "AeroWarptics 1.4: ship berths, rift gates for trains, flying in formation, rift storms and a lot of new machines. Distant Horizons 3.5 needs less graphics memory. Create Stuff and Additions is updated too. You need this version to join the server.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
-    "sablereforgedplay-"
+    "sablereforgedplay-",
+    "sable_sa_compat-"
   ],
   "dhLodPack": {
     "id": "s3-2026-12-11-dh341",
