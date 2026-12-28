@@ -36,8 +36,8 @@ hash = "6afdb3caa16b864261906cbd41569ae21ee3444e5ef6de4eb1111870164ef0ae"
 metafile = true
 
 [[files]]
-file = "mods/aerowarptics-1-3-0.pw.toml"
-hash = "43cd9e4320c8b3758d3b87a9666da9b6780e1ff80972b1624a776784a541cbd1"
+file = "mods/aerowarptics-1-4-0.pw.toml"
+hash = "de99d6f07439f962cda790884c7b50cf3d66c27b74bcdd7c77b52f82155b9445"
 metafile = true
 
 [[files]]
@@ -166,8 +166,8 @@ hash = "02b2691c5dc4e13509bb935a7cfc728ae46a0c225e91e1c363580b9a6a71c2d9"
 metafile = true
 
 [[files]]
-file = "mods/coffeesaerocore-1-5-15.pw.toml"
-hash = "12fb552db8e0ee81de5e2757b7c89db637a6be18ecc6cc812fbc289e842d3238"
+file = "mods/coffeesaerocore-1-5-16.pw.toml"
+hash = "a7f50cb1fe6d20c6ca69db71d683dcb5286d1d33f1013ae00a9ff268f8964222"
 metafile = true
 
 [[files]]
@@ -352,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-stuff-additions1-21-1-v2-1-4b.pw.toml"
-hash = "0ab3f2c1977aa2b1ed1d87c1fbd07ea56e64109e7c4649df4b30208e817ff86e"
+hash = "25bf0bc04766b828dcf98858357fb0574d4b647904d69cc8b5d536c9e15946bb"
 metafile = true
 
 [[files]]
@@ -501,8 +501,8 @@ hash = "507143ca78d5c7a8b76d6c707dc02bfa791c37bb913c4cad6d00559da9a606a9"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons-3-4-1-1-21-1-fabric-neoforge.pw.toml"
-hash = "c7c17f779db9e6838379d4f64ebe9c53bcff91592cd7ee106c1281e663ef430f"
+file = "mods/distanthorizons-3-5-0-1-21-1-fabric-neoforge.pw.toml"
+hash = "618745f17edcf0127f78ead615234bbf49e23dfaf603931a0d7cf761626c2a4a"
 metafile = true
 
 [[files]]
@@ -891,11 +891,6 @@ hash = "2f4210e15c3a480b95f88238339d013e6f001fbee88615e4e3e674dbc29d09d6"
 metafile = true
 
 [[files]]
-file = "mods/sable-sa-compat-1-0-4.pw.toml"
-hash = "a98213143991ac10820c630ecf6ed4a4d3bd573405024921beecaa06e39b9c0c"
-metafile = true
-
-[[files]]
 file = "mods/sablefarandwide-1-0-0.pw.toml"
 hash = "6dba3010737a5d8a94cefdc85f6eb45ad9d68345b793335f2aeb5515f4464375"
 metafile = true
@@ -976,8 +971,8 @@ hash = "86875e09c038ed6322d571ed721d1dd9734435ad64b76c9511c2caf9941d5ee3"
 metafile = true
 
 [[files]]
-file = "mods/ssrd-1-8-7-1-21-1.pw.toml"
-hash = "3d9bc494d1ddd5e25753c8fbf28c4562f7640b3a34ca75861810a7f628198619"
+file = "mods/ssrd-2-1-2-1-21-1.pw.toml"
+hash = "381a800506fb7a28b6e77fa0342c3a1a6eca68dffcef48ba286e7279d801dbbf"
 metafile = true
 
 [[files]]
@@ -1156,7 +1151,7 @@ hash = "dc36185345b3dad0a77f8b920cc2c658dd1e171118c717add17aadae68bfdd39"
 
 [[files]]
 file = "overrides/config/coffeesaerosmp_core-client.toml"
-hash = "f1ddaf23539c9dcc0077c4ae485c465db27a57586a1a05dcc37c8824c3d4ec54"
+hash = "aff85e62211381098e0e70d5fc3e53a9e61d5ab7ef3072a16316af22376fd33b"
 
 [[files]]
 file = "overrides/config/simple-rpc/simple-rpc.toml"

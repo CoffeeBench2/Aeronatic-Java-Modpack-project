@@ -1,0 +1,8 @@
+name = "aerowarptics-1.4.0"
+filename = "aerowarptics-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.4/aerowarptics-1.4.0.jar"
+hash-format = "sha256"
+hash = "b395fef4f8b1f5959e1588ac083d1de19e3ab85f55b84c37a4b25184575e1993"

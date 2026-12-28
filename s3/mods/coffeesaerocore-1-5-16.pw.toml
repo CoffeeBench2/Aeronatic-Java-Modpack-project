@@ -1,0 +1,8 @@
+name = "CoffeesAeroCore-1.5.16"
+filename = "CoffeesAeroCore-1.5.16.jar"
+side = "client"
+
+[download]
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.4/CoffeesAeroCore-1.5.16.jar"
+hash-format = "sha256"
+hash = "57b2ed33aa27771956f028709bbb25a7a0ddcc49891efbe59793008ee5ac597d"
