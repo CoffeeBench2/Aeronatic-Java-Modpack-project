@@ -166,8 +166,8 @@ hash = "02b2691c5dc4e13509bb935a7cfc728ae46a0c225e91e1c363580b9a6a71c2d9"
 metafile = true
 
 [[files]]
-file = "mods/coffeesaerocore-1-5-13.pw.toml"
-hash = "e1a029588f4700537dd44df5ba29bed843194e1c887f0d369f0d4c37a9f34744"
+file = "mods/coffeesaerocore-1-5-15.pw.toml"
+hash = "12fb552db8e0ee81de5e2757b7c89db637a6be18ecc6cc812fbc289e842d3238"
 metafile = true
 
 [[files]]
@@ -1156,7 +1156,7 @@ hash = "dc36185345b3dad0a77f8b920cc2c658dd1e171118c717add17aadae68bfdd39"
 
 [[files]]
 file = "overrides/config/coffeesaerosmp_core-client.toml"
-hash = "4c064d69e0158f91b2d443ce6eb74886cd92c0591187cf85df5b9464732971dd"
+hash = "f1ddaf23539c9dcc0077c4ae485c465db27a57586a1a05dcc37c8824c3d4ec54"
 
 [[files]]
 file = "overrides/config/simple-rpc/simple-rpc.toml"
