@@ -501,8 +501,8 @@ hash = "507143ca78d5c7a8b76d6c707dc02bfa791c37bb913c4cad6d00559da9a606a9"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons-3-5-0-1-21-1-fabric-neoforge.pw.toml"
-hash = "618745f17edcf0127f78ead615234bbf49e23dfaf603931a0d7cf761626c2a4a"
+file = "mods/distanthorizons-3-4-1-1-21-1-fabric-neoforge.pw.toml"
+hash = "c7c17f779db9e6838379d4f64ebe9c53bcff91592cd7ee106c1281e663ef430f"
 metafile = true
 
 [[files]]
@@ -971,8 +971,8 @@ hash = "86875e09c038ed6322d571ed721d1dd9734435ad64b76c9511c2caf9941d5ee3"
 metafile = true
 
 [[files]]
-file = "mods/ssrd-2-1-2-1-21-1.pw.toml"
-hash = "381a800506fb7a28b6e77fa0342c3a1a6eca68dffcef48ba286e7279d801dbbf"
+file = "mods/ssrd-1-8-7-1-21-1.pw.toml"
+hash = "3d9bc494d1ddd5e25753c8fbf28c4562f7640b3a34ca75861810a7f628198619"
 metafile = true
 
 [[files]]
@@ -1151,7 +1151,7 @@ hash = "dc36185345b3dad0a77f8b920cc2c658dd1e171118c717add17aadae68bfdd39"
 
 [[files]]
 file = "overrides/config/coffeesaerosmp_core-client.toml"
-hash = "aff85e62211381098e0e70d5fc3e53a9e61d5ab7ef3072a16316af22376fd33b"
+hash = "e460640abc2acda7da29d25293cd832ad051fe41d85fc51f28cc28b1a02991ba"
 
 [[files]]
 file = "overrides/config/simple-rpc/simple-rpc.toml"
