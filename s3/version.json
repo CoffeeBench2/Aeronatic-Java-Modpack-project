@@ -1,9 +1,9 @@
 {
-  "version": "3.7.5",
+  "version": "3.7.6",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Fixes the blank blue screen some of you got after the last update. AeroWarptics 1.4: ship berths, rift gates for trains, flying in formation, rift storms and a lot of new machines. Create Stuff and Additions is updated too. You need this version to join the server.",
+  "notes": "More FPS, most of all outside near ships and with a shader pack. After an update the game now starts again by itself if you use Prism.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
