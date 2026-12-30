@@ -1,0 +1,8 @@
+name = "SodiumChloride-0.6.1"
+filename = "SodiumChloride-0.6.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.6/SodiumChloride-0.6.1.jar"
+hash-format = "sha256"
+hash = "bf7491cd6b83fc5ba804895ce878d03b630f04acc160321357d568eee8890509"
