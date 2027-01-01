@@ -1,0 +1,8 @@
+name = "letitwalk_remote-1.2.0"
+filename = "letitwalk_remote-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-v3.7.8/letitwalk_remote-1.2.0.jar"
+hash-format = "sha256"
+hash = "4ba12df976cd1929f6de6817124b4570f251d964d0f98b7e9b3c55d5cf5c5dcc"

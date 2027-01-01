@@ -731,6 +731,11 @@ hash = "5d4c5ca491ee26016fb8ba4c77ff091f58bdeab8a6b683fdf0bbc0a594ce8b52"
 metafile = true
 
 [[files]]
+file = "mods/letitwalk-remote-1-2-0.pw.toml"
+hash = "bea681c51c6db10e5d0953f5206e01251853311ec979476bacd30b210ef4ee62"
+metafile = true
+
+[[files]]
 file = "mods/letmedespawn-1-21-x-neoforge-1-5-0.pw.toml"
 hash = "9f8ec73089a61f1730c2840f975218870c4383a1718c92da0dec54b2f7d02193"
 metafile = true
@@ -1156,7 +1161,7 @@ hash = "dc36185345b3dad0a77f8b920cc2c658dd1e171118c717add17aadae68bfdd39"
 
 [[files]]
 file = "overrides/config/coffeesaerosmp_core-client.toml"
-hash = "2e92de2bd193f14175b0571af70002e70b128c7aee851e27605ac7e26001c8fb"
+hash = "4125615715e6a0ce663e6fb7063a98d48780574e1e98bdb8068d65d49d961395"
 
 [[files]]
 file = "overrides/config/simple-rpc/simple-rpc.toml"
