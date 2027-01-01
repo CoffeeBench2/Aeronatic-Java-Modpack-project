@@ -1,0 +1,13 @@
+name = "SSRD-2.1.3-1.21.1"
+filename = "SSRD-2.1.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fJ183v3D/versions/tcD1DJlf/SSRD-2.1.3-1.21.1.jar"
+hash-format = "sha512"
+hash = "0409e0b555cb04a2a52e214743a88c772dd1291fabc99d07b03828cecec7b1f5b1d146d9538afba8af757290e79381163f347f37ac4aa550e8b30127ac3c2aa8"
+
+[update]
+[update.modrinth]
+mod-id = "fJ183v3D"
+version = "tcD1DJlf"

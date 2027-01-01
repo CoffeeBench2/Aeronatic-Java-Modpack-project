@@ -1,0 +1,13 @@
+name = "spatial-gui-1.13.3+1.21.1-neoforge"
+filename = "spatial-gui-1.13.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zLBn2IE4/versions/NxKe9bTc/spatial-gui-1.13.3%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "b27faef2b91780d741cc1a4ff43f96ce7845772361695c4f54074f3433e39099bfcdd96838b4f4233d5a9d221852bdb29514480df6a53dd282e866274cb551f1"
+
+[update]
+[update.modrinth]
+mod-id = "zLBn2IE4"
+version = "NxKe9bTc"

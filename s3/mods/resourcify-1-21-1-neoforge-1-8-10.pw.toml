@@ -1,0 +1,13 @@
+name = "Resourcify (1.21.1-neoforge)-1.8.10"
+filename = "Resourcify (1.21.1-neoforge)-1.8.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RLzHAoZe/versions/vsNqPvxY/Resourcify%20%281.21.1-neoforge%29-1.8.10.jar"
+hash-format = "sha512"
+hash = "bcce3f5e7f4b31cf42894a694c28bfa2ba2322f051d7c2e2303f7e84cb0b1e34bcef20e30ab5dbc1c0ad2bc3687c8e98903fb1ca6f8f4f3aa0a67d5c7e6b8bbf"
+
+[update]
+[update.modrinth]
+mod-id = "RLzHAoZe"
+version = "vsNqPvxY"

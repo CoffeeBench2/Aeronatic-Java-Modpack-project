@@ -1,0 +1,13 @@
+name = "chat_heads-0.15.9-neoforge-1.21"
+filename = "chat_heads-0.15.9-neoforge-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/xfM5BDSy/chat_heads-0.15.9-neoforge-1.21.jar"
+hash-format = "sha512"
+hash = "4e3b3f80d2ffd752d4798bfc2ef96c3d34c1cbeaf5ea23d5d92cb39508c905d6823000134de21099cac639266056232bf9305f30ce4e8120cac65d6e439160ca"
+
+[update]
+[update.modrinth]
+mod-id = "Wb5oqrBJ"
+version = "xfM5BDSy"
