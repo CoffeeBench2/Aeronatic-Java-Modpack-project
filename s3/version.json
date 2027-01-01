@@ -1,9 +1,9 @@
 {
-  "version": "3.7.9",
+  "version": "3.7.10",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Fixed: the Spatial GUI switch is back in the settings, and Spatial GUI is off again for everyone who had it off.",
+  "notes": "Distant terrain now comes in parts: open Distant terrain on the title screen and pick the squares of the map you want. Made with Distant Horizons 3.5.0.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
@@ -35,6 +35,100 @@
         "url": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-distant-terrain-2026-12-11/s3-2026-12-11-dh341.sqlite.part4",
         "size": 794179328,
         "sha256": "83716c2b24146d9be16629e9c09fc6b049c348be05046bdd84730058065b933e"
+      }
+    ]
+  },
+  "dhLodAreas": {
+    "id": "s3-2027-01-01-dh350",
+    "season": "season1",
+    "worldFolder": "st0tmgmnjao6q@minecraft@@overworld",
+    "replaces": "s3-2026-12-11-dh341",
+    "base": "https://github.com/CoffeeBench2/Aeronatic-Java-Modpack-project/releases/download/s3-terrain-2027-01-01/",
+    "areas": [
+      {
+        "id": "x-2z-2",
+        "x": -16384,
+        "z": -16384,
+        "size": 21483520,
+        "sha256": "e6b44f6625f098870a112673edd2eaea8e725362fdad6e18fc51f50c5ec6b15b"
+      },
+      {
+        "id": "x-2z-1",
+        "x": -16384,
+        "z": -8192,
+        "size": 389046272,
+        "sha256": "61e2c8d0e93179a3eb6f3f0ef98d84babf3006bb4921fea9637745e4048f4da5"
+      },
+      {
+        "id": "x-2z0",
+        "x": -16384,
+        "z": 0,
+        "size": 218660864,
+        "sha256": "77eaaaa042f39094ca6ccf8be5066df38377317830c5ff97179119f7f0b95df8"
+      },
+      {
+        "id": "x-1z-2",
+        "x": -8192,
+        "z": -16384,
+        "size": 582156288,
+        "sha256": "a65f5bf718563749ee22f2acdec632657c6739695f5cc3b64c33efbda015c46d"
+      },
+      {
+        "id": "x-1z-1",
+        "x": -8192,
+        "z": -8192,
+        "size": 1337421824,
+        "sha256": "33daccadfea9dc71e540c45f23a3139c3c726c1288b47a2eae0d1ef9f7080825"
+      },
+      {
+        "id": "x-1z0",
+        "x": -8192,
+        "z": 0,
+        "size": 1107611648,
+        "sha256": "77a668afa00bedf298304343821f0a1d4cd17a03767e66f29997202c2055699b"
+      },
+      {
+        "id": "x0z-2",
+        "x": 0,
+        "z": -16384,
+        "size": 296054784,
+        "sha256": "9c0c2db546174db76eac9289420d17fc276b7e208f52a77988321defc47c56b6"
+      },
+      {
+        "id": "x0z-1",
+        "x": 0,
+        "z": -8192,
+        "size": 1110315008,
+        "sha256": "f6c4fbaac92e326f967ba7edc85409d7abc0a044ce9227d4d6749597d053075c"
+      },
+      {
+        "id": "x0z0",
+        "x": 0,
+        "z": 0,
+        "size": 1121284096,
+        "sha256": "d48e7de3b01433607918b1524559532d455b2714e09817c5bac08fccc00d20ba"
+      },
+      {
+        "id": "x1z-1",
+        "x": 8192,
+        "z": -8192,
+        "size": 69345280,
+        "sha256": "382fbb1624ad8c19aebae32c1c36e14a12536a902214c7c0fec8c2d220ad0aa1"
+      },
+      {
+        "id": "x1z0",
+        "x": 8192,
+        "z": 0,
+        "size": 25182208,
+        "sha256": "f95bb3db3eb43cf8904aff4eb31f1d89f3128f331da422eb2bc4f4c526d4ac9c"
+      },
+      {
+        "id": "x2z-2",
+        "x": 16384,
+        "z": -16384,
+        "size": 182403072,
+        "sha256": "e4764cc0e6213f37d8e961f9d6ba6a4546d9ef04b7a542f23c7e29b5aa07ba5f",
+        "name": "Crash site"
       }
     ]
   }
