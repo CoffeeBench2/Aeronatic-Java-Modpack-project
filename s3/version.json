@@ -3,7 +3,7 @@
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "The title screen shows a build by one of our players each time you start the game, with the names of everyone who built it. Distant Horizons is now 3.5 and needs less graphics memory. Blue screen after joining? Tell us in the errors channel on Discord.",
+  "notes": "Updated: Distant Horizons 3.5.0, SSRD 2.1.3, Chat Heads 0.15.9, Controlling 19.0.7, Resourcify 1.8.10 and Spatial GUI 1.13.3.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
