@@ -1,9 +1,9 @@
 {
-  "version": "3.7.8",
+  "version": "3.7.9",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "Added: Let it Walk: Remote Control 1.2.0 by Glaiden_. Updated: Distant Horizons 3.5.0, SSRD 2.1.3, Chat Heads 0.15.9, Controlling 19.0.7, Resourcify 1.8.10 and Spatial GUI 1.13.3. You need this version to join the server.",
+  "notes": "Fixed: the Spatial GUI switch is back in the settings, and Spatial GUI is off again for everyone who had it off.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
