@@ -1,9 +1,9 @@
 {
-  "version": "3.7.6",
+  "version": "3.7.7",
   "url": "https://modrinth.com/modpack/coffees-create-aeronautics-smp",
   "neoforge": "21.1.251",
   "minecraft": "1.21.1",
-  "notes": "More FPS, most of all outside near ships and with a shader pack. After an update the game now starts again by itself if you use Prism.",
+  "notes": "The title screen shows a build by one of our players each time you start the game, with the names of everyone who built it. Distant Horizons is now 3.5 and needs less graphics memory. Blue screen after joining? Tell us in the errors channel on Discord.",
   "retired": [
     "mapsyncer-",
     "reforgedplaymod-",
